@@ -9,9 +9,9 @@ environment:
   # bound keeps everyone on the same formatter regardless of their SDK.
   sdk: ">=3.7.0 <4.0.0"
 dependencies:
-  cached_network_image: ^3.3.1
-  cupertino_icons: ^1.0.6
-  device_info_plus: ^13.2.0
+  cached_network_image: ^3.4.1
+  cupertino_icons: ^1.0.9
+  device_info_plus: ^13.3.0
   domain_verification_manager: ^1.0.0
   flutter:
     sdk: flutter
@@ -19,22 +19,22 @@ dependencies:
   flutter_localizations:
     sdk: flutter
   flutter_riverpod: ^2.6.1
-  flutter_secure_storage: ^10.3.1
-  flutter_svg: ^2.0.10+1
-  fluttertoast: ^10.0.0
-  http: ^1.4.0
+  flutter_secure_storage: ^10.3.4
+  flutter_svg: ^2.5.1
+  fluttertoast: ^10.0.3
+  http: ^1.6.0
   intl: ^0.20.2
-  logger: ^2.0.1
-  package_info_plus: ^10.2.1
+  logger: ^2.8.0
+  package_info_plus: ^10.2.2
   flutter_sharing_intent: ^2.0.4
-  share_plus: ^13.3.0
-  shared_preferences: ^2.5.3
-  url_launcher: ^6.3.1
+  share_plus: ^13.3.1
+  shared_preferences: ^2.5.6
+  url_launcher: ^6.3.3
   # Using flutter_inappwebview instead of webview_flutter
   flutter_inappwebview: ^6.1.5
 
 dev_dependencies:
-  flutter_launcher_icons: ^0.14.3
+  flutter_launcher_icons: ^0.14.4
   flutter_lints: ^6.0.0
   flutter_test:
     sdk: flutter
