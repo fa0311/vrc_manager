@@ -18,7 +18,7 @@ dependencies:
   flutter_json_viewer: ^1.0.1
   flutter_localizations:
     sdk: flutter
-  flutter_riverpod: ^2.6.1
+  flutter_riverpod: ^3.5.0
   flutter_secure_storage: ^10.3.4
   flutter_svg: ^2.5.1
   fluttertoast: ^10.0.3
