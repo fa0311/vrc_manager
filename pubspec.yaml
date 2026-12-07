@@ -9,7 +9,7 @@ environment:
   # bound keeps everyone on the same formatter regardless of their SDK.
   sdk: ">=3.7.0 <4.0.0"
 dependencies:
-  cached_network_image: ^3.4.1
+  cached_network_image: ^4.1.1
   cupertino_icons: ^1.0.9
   device_info_plus: ^13.3.0
   domain_verification_manager: ^1.0.0
